@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pcBrandOuter" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="pcBrandInner" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141627" />
+      <stop offset="100%" stop-color="#090a12" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="17" fill="url(#pcBrandInner)" stroke="url(#pcBrandOuter)" stroke-width="2.2" />
+  <path
+    d="M17 21C17 17.6863 19.6863 15 23 15H41C44.3137 15 47 17.6863 47 21V36C47 39.3137 44.3137 42 41 42H27.5L19.5 48.5V42H23C19.6863 42 17 39.3137 17 36V21Z"
+    fill="url(#pcBrandOuter)"
+    fill-opacity="0.14"
+    stroke="url(#pcBrandOuter)"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M22 28.5H26L28.8 22L32.8 35L36 25.5L38.2 28.5H42"
+    stroke="#ffffff"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
