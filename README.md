@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.svg" width="88" height="88" alt="PulseChat Logo" />
+  <img src="./logo.png" width="96" height="96" alt="PulseChat Logo" />
 </p>
 
 <h1 align="center">PulseChat</h1>
